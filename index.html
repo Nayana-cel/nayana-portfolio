@@ -218,13 +218,14 @@
                 class="w-full h-full object-cover object-top"
                 onerror="handleImageFallback(this)"
               />
+              <img 
+            id="hero-portrait-img" 
+            src="me.jpeg" 
+            alt="Nayana M.M — MBA Candidate in Finance & Marketing" 
+            class="w-full h-full object-cover object-top" 
+            onerror="handleImageFallback(this)" 
+          />
               
-              <!-- Subtle Hover Camera Trigger to Swap/Persist Portrait Locally -->
-              <label for="portrait-upload" title="Replace or load portrait photo" class="opacity-0 group-hover:opacity-100 focus-within:opacity-100 absolute top-3 right-3 cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-navy-900/85 hover:bg-blue-600 text-white text-[11px] font-semibold border border-slate-700 backdrop-blur-md transition-all shadow-lg">
-                <i data-lucide="camera" class="w-3.5 h-3.5 text-blue-400"></i>
-                <span>Change Photo</span>
-              </label>
-              <input id="portrait-upload" type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)" />
 
               <!-- Bottom Glass Caption Bar -->
               <div class="absolute bottom-3 left-3 right-3 rounded-xl bg-navy-900/90 backdrop-blur-md border border-slate-700/80 px-4 py-3 flex items-center justify-between">
