@@ -512,10 +512,10 @@
                 <p class="text-sm font-semibold text-blue-600 mt-0.5">Digital Marketing Intern • August 2023 – December 2023 (5 Months)</p>
               </div>
             </div>
-            <button onclick="openCertModal('networkz-intern')" class="self-start sm:self-center inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-navy-900 hover:bg-blue-600 text-white text-xs font-bold transition-colors shrink-0">
+           <a href="networkz-internship.jpg.jpeg" target="_blank" rel="noopener noreferrer" class="self-start sm:self-center inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-navy-900 hover:bg-blue-600 text-white text-xs font-bold transition-colors shrink-0">
               <i data-lucide="badge-check" class="w-4 h-4 text-blue-400"></i>
               <span>VERIFY CERTIFICATE</span>
-            </button>
+            </a>
           </div>
 
           <div class="p-6 sm:p-8">
@@ -579,10 +579,10 @@
                   <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
                     Coordinated social work volunteering for the Integrated Educational Support Programme in collaboration with <strong>Insight for Innovation</strong>, <strong>NSS Kerala State Cell</strong>, and <strong>Tata Elxsi</strong>.
                   </p>
-                </div>
-                <button onclick="openCertModal('project-disha')" class="mt-3 text-left text-xs font-bold text-blue-600 hover:underline">
-                  View Verified Certificate →
-                </button>
+                </div><a href="project-disha.pdf.jpeg" target="_blank" rel="noopener noreferrer" class="mt-3 text-left text-xs font-bold text-blue-600 hover:underline">
+  View Verified Certificate →
+</a>
+               
               </div>
 
               <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between">
@@ -606,9 +606,9 @@
                     Participated in and helped coordinate a 3-day residential environmental conservation and community cleanliness camp for NSS volunteers at MES College, Chathamangalam.
                   </p>
                 </div>
-                <button onclick="openCertModal('nss-nature')" class="mt-3 text-left text-xs font-bold text-blue-600 hover:underline">
-                  View Verified Certificate →
-                </button>
+               <a href="nature-camp.jpg.jpeg" target="_blank" rel="noopener noreferrer" class="mt-3 text-left text-xs font-bold text-blue-600 hover:underline">
+  View Verified Certificate →
+</a>
               </div>
             </div>
           </div>
@@ -1731,7 +1731,7 @@
       {
         id: 'cfi-finance',
         badge: 'CORPORATE FINANCE',
-        title: 'CFI Corporate Finance Foundations Professional Certificate',
+        title:file: 'cfi.certificate.jpg.jpeg', 'CFI Corporate Finance Foundations Professional Certificate',
         issuer: 'Corporate Finance Institute (CFI) & LinkedIn Learning',
         date: 'Nov 30, 2026 • 11 hrs 6 mins',
         credId: 'ID: 08adbdc51688745b3079d01c101cff7a5ac0802a4b14fe30beb3369287bd6ce4',
@@ -1740,7 +1740,7 @@
       {
         id: 'iim-calcutta',
         badge: 'BUSINESS ANALYTICS',
-        title: 'Business Analytics Training Program',
+        title:file: 'iim-calcutta-analytics.jpg.jpeg', 'Business Analytics Training Program',
         issuer: 'E-Cell IIM Calcutta & Makeintern',
         date: 'Aug 6–8, 2024 • 3-Day Offline Program',
         credId: 'Providence Women\'s College (Autonomous)',
@@ -1749,7 +1749,7 @@
       {
         id: 'bajaj-finserv',
         badge: 'BANKING, FINANCE & HR',
-        title: 'Certificate Programme in Banking, Finance & Insurance',
+        title:file: 'bajaj-finserv-bfsi.jpg.jpeg', 'Certificate Programme in Banking, Finance & Insurance',
         issuer: 'Bajaj Finserv Limited',
         date: 'Completed • BFSI Sector Workshop',
         credId: 'Certificate ID: BFSA70102',
@@ -1776,7 +1776,7 @@
       {
         id: 'scole-dca',
         badge: 'TECHNICAL DIPLOMA',
-        title: 'Diploma in Computer Application (DCA) — Grade A',
+        title:file: 'dca-certificate.jpg.jpeg', 'Diploma in Computer Application (DCA) — Grade A',
         issuer: 'SCOLE-Kerala • Govt. of Kerala',
         date: 'Aug / Oct 2023 • Grade A',
         credId: 'Reg. No: 81916 • Cert: 0009006',
@@ -1860,9 +1860,10 @@
           </div>
           <div class="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between gap-2">
             <span class="text-[10px] font-mono text-slate-400 truncate max-w-[165px]" title="${c.credId}">${c.credId}</span>
-            <button type="button" onclick="openCertModal('${c.id}')" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition-colors shrink-0">
-              View Details
-            </button>
+          ${c.file
+          ? `<a href="${c.file}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition-colors shrink-0">View Certificate</a>`
+          : `<span class="text-[11px] font-semibold text-slate-400">Credential Verified</span>`
+        }
           </div>
         </div>
       `).join('');
